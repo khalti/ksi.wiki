@@ -73,3 +73,7 @@ This sub-command will initiate the push protocol, where developers will be asked
 This  sub-command will try to pull any latest changes (remote) and only if there are no any new changes or doesn’t result in conflicts, it will continue or else it will exit for developer to resolve the conflicts.
 
 - *Then it will run `git add .` command to stage all of the changes.*
+    
+    If there are new changes, it will prompt developer to enter the commit title. Commit title can be 50 characters long. So, be wise while writing title. You can add other info about commit into description which will prompt after title is entered.
+    
+    Then finally, will push the commits.
